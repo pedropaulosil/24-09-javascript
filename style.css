@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding:0;
+}
+.cabecalho {
+    height: 50px;
+    background-color:rgb(42, 94, 238);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+.cabecalho a{
+    
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;   
+}
+.container {
+    background-image: url(melhores-jogos-de-videogame-de-todos-os-tempos-lista-ranking.jpg);
+    background-repeat: no-repeat;
+    margin-top: 2%;
+    background-size: 2000px 750px;
+    background-position-y: 0px;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.imagem{
+    margin-top:400px;
+    height:400px;
+    width:600px;
+}
+.imagem2{
+    margin-top:400px;
+    height:700px;
+    width:700px;
+
+}
+.imagem3{
+    display: flex;
+    height: 2000px;
+    width:700px;
+    
+}
+
+
+h1{
+font-weight: 400;
+font-family:Arial, Helvetica, sans-serif;
+color:black;
+text-align: justify;
+padding-left: 80px;
+padding-right: 80px;
+}
+
+h2{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-align: left;
+height: 60px;
+font-size: 40px;
+padding-left: 80px;
+color:rgb(42, 94, 238);
+text-align: center;
+}
